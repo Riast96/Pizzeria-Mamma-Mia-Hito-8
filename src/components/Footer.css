@@ -1,0 +1,9 @@
+footer{
+    box-sizing: border-box;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #212529;
+    height: 4rem;
+    color: white;
+}

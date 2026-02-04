@@ -1,0 +1,172 @@
+.cart{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    box-sizing: border-box;
+    height: 100%;
+    background-color: white;
+    color: black;
+    flex-grow: 1;
+    gap: 3rem;
+    padding: 2rem;
+}
+
+.listaPizzas{
+    display: flex;
+    flex-direction: column;
+    width: fit-content;
+}
+
+.textoVacio{
+    display: flex;
+    font-size: 2rem;
+    font-weight: 500;
+    justify-content: center;
+    width: 100%;
+}
+
+tr{
+    margin: 0.5rem 0;
+}
+
+.itemPizza{
+    display: flex;
+    flex-direction: row;
+    justify-content: start;
+    align-items: center;
+    height: 5rem;
+    width: 100%;
+    gap: 1.5rem;
+    padding: 0.5rem;
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+
+.itemPizza h4{
+    text-wrap-mode: nowrap;
+    font-size: 1.5rem;
+    flex-grow: 1;
+}
+
+.imgPizzaContainer{
+    height: 5rem;
+    width: 7rem;
+    border-radius: 5px;
+    overflow: hidden;
+}
+
+.imgPizzaContainer img {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+}
+
+.nombrePizza{
+    width: 18rem;
+    text-align: left;
+}
+
+.precioPizza{
+    font-size: 1.5rem;
+    flex-grow: 0;
+}
+
+.botones{
+    display: flex;
+    flex-direction: row;
+    gap: 1rem;
+    justify-content: center;
+    align-items: center;
+    font-weight: 500;
+    font-size: 1.3rem;
+}
+
+button{
+    box-sizing: border-box;
+    padding: 0.5rem 1rem;
+    font-size: 1.3rem;
+    font-weight: 600;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.botones p{
+    min-width: 2rem;
+}
+
+.btnPlus{
+    box-sizing: border-box;
+    color: blue;
+    background-color: white;
+    border: 1px solid blue;
+    height: 40px;
+    width: 40px;
+    line-height: 0;
+    padding: 0 0 0.1rem 0;
+    margin: 0;
+}
+
+.btnMinus{
+    box-sizing: border-box;
+    color: red;
+    background-color: white;
+    border: 1px solid red;
+    height: 40px;
+    width: 40px;
+    line-height: 0;
+    padding: 0 0 0.2rem 0;
+    margin: 0;
+}
+
+.btnMinus:focus, .btnPlus:focus{
+    outline: none;
+}
+
+.btnMinus:hover, .btnPlus:hover{
+    border-color: inherit;
+}
+
+.totalPizzas{
+    display: flex;
+    flex-direction: row;
+    justify-content: end;
+    align-items: center;
+    height: 5rem;
+    width: 45%;
+    gap: 1.5rem;
+    margin-left: auto;
+    padding: 0.5rem;
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+
+.detallesTotal{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 2rem;
+    width: 24rem;
+}
+
+.textoTotal{
+    font-size: 1.5rem;
+    text-align: left;
+    flex-grow: 1;
+}
+
+.precioTotal{
+    font-size: 1.5rem;
+    text-align: left;
+}
+
+
+.btnPagar{
+    background-color: #646cff;
+    color: white;
+    border: none;
+    width: 13rem;
+    font-size: 1.5rem;
+    margin: 0;
+}

@@ -1,0 +1,11 @@
+.notFound{
+    background-color: white;
+    color: black;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    flex-grow: 1;
+    gap: 4rem;
+}

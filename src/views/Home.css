@@ -1,0 +1,11 @@
+.pizzas{
+    box-sizing: border-box;
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 3rem;
+    padding: 3rem 3rem;
+    background-color: white;
+    color: black;
+}
